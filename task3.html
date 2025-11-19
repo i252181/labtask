@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Records</title>
+</head>
+<body>
+
+    <h1 style="text-align:center; font-family:Arial;">Student Information Table</h1>
+
+    <table 
+        border="1" 
+        style="width:80%; margin:auto; border-collapse:collapse; text-align:center;">
+
+        <tr>
+            <th style="background-color:green; color:white; padding:10px; font-size:18px;">Student ID</th>
+            <th style="background-color:green; color:white; padding:10px; font-size:18px;">Name</th>
+            <th style="background-color:green; color:white; padding:10px; font-size:18px;">Age</th>
+            <th style="background-color:green; color:white; padding:10px; font-size:18px;">Gender</th>
+            <th style="background-color:green; color:white; padding:10px; font-size:18px;">Marks</th>
+            <th style="background-color:green; color:white; padding:10px; font-size:18px;">City</th>
+        </tr>
+
+        <tr>
+            <td style="background-color:lightgoldenrodyellow; padding:8px;">ST001</td>
+            <td style="background-color:lightgoldenrodyellow; padding:8px;">Ayesha Khan</td>
+            <td style="background-color:lightgoldenrodyellow; padding:8px;">20</td>
+            <td style="background-color:lightgoldenrodyellow; padding:8px;">Female</td>
+            <td style="background-color:lightgoldenrodyellow; padding:8px;">89</td>
+            <td style="background-color:lightgoldenrodyellow; padding:8px;">Islamabad</td>
+        </tr>
+
+        <tr>
+            <td style="background-color:lightgoldenrodyellow; padding:8px;">ST002</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">Ali Raza</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">21</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">Male</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">76</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">Lahore</td>
+        </tr>
+
+        <tr>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">ST003</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">Maria Ahmed</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">19</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">Female</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">92</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">Karachi</td>
+        </tr>
+
+        <tr>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">ST004</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">Hassan Iqbal</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">22</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">Male</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">81</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">Rawalpindi</td>
+        </tr>
+
+        <tr>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">ST005</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">Fatima Noor</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">20</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">Female</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">88</td>
+            <td style="background-color:lightgoldenrodyellow;padding:8px;">Peshawar</td>
+        </tr>
+    </table>
+    <br>
+    <button onclick="showStudentInfo()">Show Student Info</button><br>
+    <button onclick="showLabInfo()">Show Lab Info</button><br>
+    <button onclick="Alert()">Alert</button>
+    
+
+    <script>
+    function showStudentInfo() {
+console.log("Displaying student information...");
+window.alert("This webpage displays student records in an HTML table.");
+}
+function showLabInfo() {
+console.log("Displaying lab information...");
+window.alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+}
+function Alert() {
+console.log("Displaying student information...");
+window.alert("ALERT!!!!");
+}
+</script>
+
+</body>
+</html>
